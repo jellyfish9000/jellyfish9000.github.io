@@ -1,7 +1,7 @@
 ---
 layout: base.njk
-title: My New Website
+title: Manus
 ---
 
-# Welcome to my website!
-This page was built with eleventy in vs code
+# Welcome to Manus!
+This page was built with the intention of teaching the skill of learning and providing tools for students 
